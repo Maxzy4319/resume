@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maxzy Chik — Resume</title>
+<meta name="description" content="Maxzy Chik — Product Manager specializing in AI, social platforms, and cross-strait/HK-Macao affairs. M.A. Peking University, B.Econ. Sichuan University. Former Tencent PM.">
+<meta name="author" content="Maxzy Chik">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Maxzy Chik — Resume">
+<meta property="og:description" content="Product Manager · AI · Strategy — M.A. Peking University · Former Tencent PCG PM">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maxzy Chik — Resume">
+<meta name="twitter:description" content="Product Manager · AI · Strategy — M.A. Peking University · Former Tencent PCG PM">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📄%3C/text%3E%3C/svg%3E">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+  :root {
+    --primary: #1a1a2e;
+    --accent: #2d6a9f;
+    --accent-light: #e8f1f8;
+    --text: #2c2c2c;
+    --text-light: #5a5a5a;
+    --border: #e2e2e2;
+    --bg: #ffffff;
+    --section-bg: #fafbfc;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f0f2f5;
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 40px auto;
+    background: var(--bg);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #2d6a9f 100%);
+    color: #fff;
+    padding: 48px 56px 40px;
+    position: relative;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #f0c040, #e87040, #2d6a9f);
+  }
+  .header h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+  .header .subtitle {
+    font-size: 15px;
+    font-weight: 300;
+    opacity: 0.85;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+  }
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 13.5px;
+    font-weight: 400;
+    opacity: 0.92;
+  }
+  .contact-row a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+  }
+  .contact-row a:hover { border-bottom-color: #fff; }
+  .contact-item { display: flex; align-items: center; gap: 6px; }
+  .contact-item svg { width: 15px; height: 15px; fill: rgba(255,255,255,0.8); flex-shrink: 0; }
+
+  /* ===== MAIN BODY ===== */
+  .body { padding: 36px 56px 48px; }
+
+  .section { margin-bottom: 32px; }
+  .section:last-child { margin-bottom: 0; }
+
+  .section-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-title svg { width: 20px; height: 20px; fill: var(--accent); flex-shrink: 0; }
+
+  /* ===== ENTRY BLOCKS ===== */
+  .entry { margin-bottom: 20px; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    margin-bottom: 2px;
+  }
+  .entry-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--primary);
+  }
+  .entry-date {
+    font-size: 13px;
+    color: var(--accent);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .entry-sub {
+    font-size: 13.5px;
+    color: var(--text-light);
+    font-weight: 400;
+    margin-bottom: 6px;
+    font-style: italic;
+  }
+
+  .entry ul {
+    padding-left: 18px;
+    margin-top: 4px;
+  }
+  .entry li {
+    font-size: 13.5px;
+    color: var(--text);
+    line-height: 1.65;
+    margin-bottom: 5px;
+  }
+  .entry li::marker { color: var(--accent); }
+
+  /* ===== COMPACT LISTS ===== */
+  .compact-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 6px 0;
+    border-bottom: 1px solid #f0f0f0;
+    flex-wrap: wrap;
+  }
+  .compact-entry:last-child { border-bottom: none; }
+  .compact-left { font-size: 13.5px; font-weight: 500; color: var(--primary); }
+  .compact-mid { font-size: 13px; color: var(--text-light); flex: 1; margin-left: 12px; }
+  .compact-right { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+  /* ===== SKILLS BAR ===== */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 32px;
+  }
+  .skill-item {
+    font-size: 13.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .skill-label { font-weight: 500; color: var(--primary); min-width: 80px; }
+  .skill-value { color: var(--text-light); }
+
+  /* ===== TAG BADGES ===== */
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .tag {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 20px;
+  }
+
+  /* ===== ADDITIONAL ROLES ===== */
+  .roles-box {
+    background: var(--section-bg);
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 10px;
+  }
+  .roles-box p {
+    font-size: 13px;
+    color: var(--text-light);
+    line-height: 1.65;
+  }
+
+  /* ===== PRINT ===== */
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; margin: 0; border-radius: 0; }
+    .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  @media (max-width: 680px) {
+    .header { padding: 32px 24px 28px; }
+    .header h1 { font-size: 28px; }
+    .body { padding: 24px 24px 36px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .entry-header { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Maxzy Chik</h1>
+    <div class="subtitle">Product Manager &middot; AI &middot; Strategy</div>
+    <div class="contact-row">
+      <span class="contact-item">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.2 2.2z"/></svg>
+        +86 131-1286-5931
+      </span>
+      <span class="contact-item">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        <a href="mailto:Maxzy4319@gmail.com">Maxzy4319@gmail.com</a>
+      </span>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+        Education
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Peking University — M.A.</span>
+          <span class="entry-date">Sep 2023 – Jun 2025</span>
+        </div>
+        <div class="entry-sub">School of International Studies · Taiwan, Hong Kong, Macao & World Affairs</div>
+        <ul>
+          <li>Coursework: Contemporary Chinese Political Economy, Hong Kong & Macao Political Economy, Taiwan Political Economy, Chinese Borderlands & Ethnic Studies, "One Country Two Systems" & Reunification Models, 20th-Century Chinese Politics, Political Theory</li>
+          <li>Honors: National Best Model CPPCC Proposal (2023); Graduate Academic Scholarship</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Sichuan University — B.Econ.</span>
+          <span class="entry-date">Sep 2019 – Jun 2023</span>
+        </div>
+        <div class="entry-sub">School of Economics · Financial Engineering</div>
+        <ul>
+          <li>Coursework: Financial Risk Management, Securities Investment, Fixed-Income Securities, Finance, Macro/Microeconomics, Operations Research, Calculus, Business Negotiation</li>
+          <li>Honors: Outstanding Graduate; "Top 100" Student Leader; National Chinese Culture Knowledge Contest 3rd Prize (2020 & 2021)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WORK EXPERIENCE -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM10 4h4v2h-4V4z"/></svg>
+        Work Experience
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Tencent — Platform &amp; Content Group (PCG)</span>
+          <span class="entry-date">Jul 2025 – Apr 2026</span>
+        </div>
+        <div class="entry-sub">Product Manager, QQ Space</div>
+        <ul>
+          <li><strong>AI Product Development:</strong> Led the full 0-to-1 lifecycle of "QQ Brain Spark," which launched in late 2025 and attracted <strong>100M+ participants</strong> during the Spring Festival, earning a personal commendation from Tencent founder Pony Ma. Drove the "AI Smart Image" feature upgrade, boosting both click-through and publish rates by <strong>35%</strong>. Continuously explored AI × social integration paths, scaling AI features across a platform with <strong>hundreds of millions of DAU</strong>.</li>
+          <li><strong>Full-Stack PM (AI Coding):</strong> Independently delivered end-to-end product cycles — planning → AI-assisted development → staging builds → trunk merge → release — achieving one-stop delivery and significantly reducing dev cycles and communication overhead.</li>
+          <li><strong>HarmonyOS Development:</strong> Participated in building QQ for HarmonyOS from scratch; led core feature delivery for the QQ Space module, contributing to <strong>20M+ MAU</strong>. Achieved the <strong>lowest negative-feedback rate</strong> across all QQ HarmonyOS modules. Awarded <strong>Huawei HarmonyOS Ecosystem Partner</strong> recognition.</li>
+          <li><strong>Data Analytics &amp; Insights:</strong> Optimized the PC product data monitoring system on the Datong platform, enabling real-time tracking and visualization of core metrics. Delivered periodic user behavior analysis reports using funnel analysis, retention analysis, and user segmentation to drive product decisions.</li>
+          <li><strong>User Research:</strong> Organized and led field research trips to Yunnan, conducting in-depth interviews with <strong>100+ real users</strong>; compiled user research reports distributed to the entire 100-person department. Maintained <strong>300+ core user relationships</strong>, collected ongoing feedback, and drove continuous improvement in monthly satisfaction scores.</li>
+          <li><strong>Monetization &amp; Cross-Team Collaboration:</strong> Partnered with external teams on large-scale game commercialization projects, generating significant revenue and exploring synergy between social and gaming products. Coordinated design, engineering, data, and operations teams; authored PRDs and established standardized product processes.</li>
+          <li>Honors: Outstanding Onboarding Camp Participant; Huawei Ecosystem Special Appreciation Award</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- TRAINING -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+        Professional Training
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">Tsinghua University</span>
+        <span class="compact-mid">AI Special Training Program</span>
+        <span class="compact-right">Feb – Jul 2025</span>
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">Shenzhen Municipal Party School</span>
+        <span class="compact-mid">Sci-Tech Innovation Talent Program</span>
+        <span class="compact-right">Aug 2025</span>
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">Shenzhen Sci-Tech Innovation Academy</span>
+        <span class="compact-mid">Sci-Tech Innovation Talent Program</span>
+        <span class="compact-right">Feb 2025</span>
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">Shenzhen Reform &amp; Opening-up Academy</span>
+        <span class="compact-mid">Young Talent Development Program</span>
+        <span class="compact-right">May 2024</span>
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">China Youth University of Political Studies</span>
+        <span class="compact-mid">Young Political Talent Program</span>
+        <span class="compact-right">Sep 2023</span>
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">Jining Zhengde Academy</span>
+        <span class="compact-mid">Youth Political Ethics Training</span>
+        <span class="compact-right">Nov 2023</span>
+      </div>
+      <div class="compact-entry">
+        <span class="compact-left">Shanghai Youth Management Academy</span>
+        <span class="compact-mid">Youth Management Talent Program</span>
+        <span class="compact-right">May 2022</span>
+      </div>
+    </div>
+
+    <!-- INTERNSHIPS -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        Internship Experience
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">China Merchants Securities (Beijing) — Investment Banking</span>
+          <span class="entry-date">Aug – Nov 2024</span>
+        </div>
+        <div class="entry-sub">Analyst Intern</div>
+        <ul>
+          <li><strong>Non-Performing ABS Project:</strong> Coordinated communication among issuers, law firms, accounting firms, and rating agencies. Collected and organized ABS project data and bond issuance documents; prepared professional roadshow materials highlighting project value and investment merits; compiled post-review filings and maintained project archives for compliance and traceability.</li>
+          <li><strong>Credit Asset Income-Right Transfer Project:</strong> Assisted with due diligence; used cash flow models to analyze and process asset pool data for project valuation; drafted product prospectuses and regulatory filing documents; participated in post-issuance management, tracking operations and information disclosure.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Guangdong Provincial Government — HK &amp; Macao Affairs Office</span>
+          <span class="entry-date">Jul – Sep 2023</span>
+        </div>
+        <div class="entry-sub">Project Intern</div>
+        <ul>
+          <li>Maintained liaison channels with HK/Macao business associations; conducted interviews and research to collect requirements, drafted requirement documents with proposed solutions.</li>
+          <li>Provided administrative consulting to HK/Macao associations; designed end-to-end solutions for special projects to overcome administrative and legal barriers.</li>
+          <li>Produced in-depth mainland policy analysis briefs to help associations understand and implement policies effectively.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">China Merchants Group — Multi-Unit Rotation (Shenzhen)</span>
+          <span class="entry-date">Jul 2021 – Sep 2022</span>
+        </div>
+        <div class="entry-sub">Intern across three subsidiaries covering the full real-estate value chain</div>
+        <ul>
+          <li><strong>CM Shekou — Finance Dept.:</strong> Rebuilt the Pingshan project's AR/AP system using VLOOKUP-based restructuring; delivered visual reports supporting quarterly filings; streamlined land value-added tax data governance, reducing the tax filing cycle by 2 business days.</li>
+          <li><strong>CM Shekou — Industry Finance Dept.:</strong> Participated in quasi-REITs product reviews and asset restructuring; completed acquisition feasibility analysis for 3 distressed projects using financial modeling; established a standardized equity investment agreement repository, improving cross-departmental data collaboration efficiency by 30%.</li>
+          <li><strong>CM Yixing — Marketing Dept.:</strong> Led end-to-end property management bidding for parks and hospitals; prepared the Tanglangshan Park property management service proposal through on-site surveys and industry data modeling.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RESEARCH -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+        Research &amp; Academic Experience
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Peking University — Junior Research Assistant</span>
+          <span class="entry-date">Mar 2024 – Jul 2025</span>
+        </div>
+        <ul>
+          <li>Contributed to the research project "U.S. New Deal and Hong Kong" (co-supervised by Shao Shanbo, full-time advisor of the Central Policy Group); authored a policy paper on "Whole-of-Government External Engagement Practices and Deep-Level Expansion Recommendations for the HKSAR."</li>
+          <li>Hosted the PATHS Institute delegation; engaged in policy discussions with Barrister Ronny Tong (Convener of Path of Democracy) on "Repositioning Hong Kong's Unique Advantages" and with Du Lei (Deputy Director, NPCSC HK & Macao Basic Law Committee Office) on NPC decisions and interpretations concerning HK and Macao.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Sichuan University — Research Assistant</span>
+          <span class="entry-date">Mar 2020 – Dec 2022</span>
+        </div>
+        <ul>
+          <li>Participated in NSFC project "Employment Effects of Industrial Robot Adoption under the Dual-Circulation Paradigm" and an HK/Macao seed-fund project on "Formation Mechanisms of Youth National Identity and Policy Effectiveness," covering Stata preprocessing & visualization, questionnaire design, research reports, and policy recommendations.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ENTREPRENEURSHIP -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        Entrepreneurial Experience
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Sichuan-Hong Kong Bing Sutt — Founder</span>
+          <span class="entry-date">Nov 2020 – Mar 2024</span>
+        </div>
+        <ul>
+          <li>Founded a Hong Kong-style dessert & beverage brand doubling as an event planning and exhibition platform. Led fundraising, store design, market research, product R&D, supply chain development, staff management, and brand promotion. Established SOPs for operations, financial auditing, event planning, and employee training.</li>
+          <li><strong>Event Planning:</strong> Organized 10+ large-scale events including the Sichuan-HK Student Exchange (under HKSAR Government guidance), Kuanzhai Alley Food Festival, university singing contests, fashion design exhibitions, and corporate team-building. Attracted <strong>6,000+ cumulative participants</strong>; managed promotion, user acquisition & referral loops, conversion, and monetization.</li>
+          <li><strong>Recognition:</strong> Visited by the Directors of the HKSAR Economic & Trade Office in Chengdu (2021–2023); featured by Oriental TV's new-media division; re-shared by the Sichuan Provincial Publicity Department; received interview invitation from Phoenix TV.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PROJECTS & LEADERSHIP -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+        Leadership &amp; Projects
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Peking University P&amp;G Campus Elite Club — President</span>
+          <span class="entry-date">Sep 2023 – Sep 2024</span>
+        </div>
+        <ul>
+          <li><strong>Employer Branding:</strong> Led the "P&G 2023 Fall Recruitment" campaign end-to-end — planning, community operations, and promotion. Leveraged WeChat, BBS, and anonymous forums for precision outreach: article reads grew <strong>20% YoY</strong>, application submissions surged <strong>50%+</strong>, offline talks drew <strong>200+ attendees</strong>, and online community reached <strong>500+ members</strong>.</li>
+          <li><strong>Community Ops:</strong> Monitored high-frequency keywords to dynamically adjust strategies; established scripted engagement norms and referral incentive systems for viral growth.</li>
+          <li><strong>Global Survey:</strong> Co-organized employer branding research across <strong>26 universities</strong> (China, US, UK, Australia), collecting <strong>3,000+ valid samples</strong> and delivering insight reports to inform brand positioning.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">PKU Innovation Society — Deputy Director, Policy Support</span>
+          <span class="entry-date">Sep 2023 – Present</span>
+        </div>
+        <ul>
+          <li>Independently established partnership with the Guangzhou Government's Beijing Liaison Office, securing <strong>¥40,000+ worth</strong> of material sponsorships (100+ boxes) for society events and recruitment. Built a long-term point-to-point cooperation mechanism ensuring resource continuity.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Sichuan Hong Kong Students Federation (NGO) — Executive President</span>
+          <span class="entry-date">Sep 2021 – Jun 2022</span>
+        </div>
+        <ul>
+          <li>Managed daily operations, content review, event planning, and process auditing; reported regularly to provincial/municipal United Front departments. Grew WeChat followers <strong>120% YoY</strong> and annual article reads <strong>280% YoY</strong>.</li>
+          <li><strong>Government Partnerships:</strong> Co-organized multiple civic education programs with Chengdu municipal and district governments; attracted <strong>800+ participants</strong> and coverage from <strong>10+ media outlets</strong> including Xinhua, People's Daily, and Ta Kung Pao.</li>
+          <li><strong>Corporate Partnerships:</strong> Signed a CSR strategic MOU with Tianqi Lithium to advance sustainability and ESG initiatives; organized enterprise visits and internships with CM Shekou, Savills, DTZ, and other listed firms.</li>
+          <li><strong>Institutional Partnerships:</strong> Collaborated with Guangdong CYL on "Wings Plan," Sichuan Youth Federation on HK/Macao/Taiwan summer internships, Qianhai International Talent Center, and the China International Youth Exchange Center on the "Create in the Greater Bay Area" program.</li>
+        </ul>
+      </div>
+
+      <div class="roles-box">
+        <p><strong>Other Leadership Roles:</strong> Vice President, PKU Entrepreneurship & Investment Association · Vice President, PKU HK/Macao/Taiwan Graduate Development Center · Supervisor, Beijing HK Students Federation (NGO) · Deputy Secretary-General, Hong Kong–Sichuan Youth Association</p>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+      <div class="section-title">
+        <svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+        Skills &amp; Languages
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <span class="skill-label">AI / LLM</span>
+          <span class="skill-value">Proficient in LLM applications & prompt engineering</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Design</span>
+          <span class="skill-value">Graphic design & visual communication</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Data</span>
+          <span class="skill-value">Data analysis, Stata, financial modeling</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Content</span>
+          <span class="skill-value">Social media ops (100K+ reads on Xiaohongshu)</span>
+        </div>
+      </div>
+      <div style="margin-top: 16px;">
+        <div class="skills-grid">
+          <div class="skill-item">
+            <span class="skill-label">Mandarin</span>
+            <span class="skill-value">Native</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-label">Cantonese</span>
+            <span class="skill-value">Native</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-label">English</span>
+            <span class="skill-value">Fluent (IELTS 7.0)</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-label">Japanese</span>
+            <span class="skill-value">Conversational</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /body -->
+</div><!-- /page -->
+</body>
+</html>
